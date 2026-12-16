@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the software and specify the Git revision and Lean declaration used."
+type: software
+title: "TriangleGroup237 — The (2,3,7) triangle group as an explicit cocompact Fuchsian group"
+authors:
+  - family-names: Zheng
+    given-names: Dingchuan
+license: Apache-2.0
